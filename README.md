@@ -29,7 +29,7 @@ Desenvolvimento de software, inteligência artificial, segurança da informaçã
 
 Aberto a oportunidades e projetos em desenvolvimento de software.
 
-- LinkedIn: [Jonatas Gabriel Moraes Patrasana](https://www.linkedin.com/in/jonatas-gabriel-moraes-patrasana-16096a357/)
+- LinkedIn: [Jonatas Gabriel Moraes Patrasana](https://www.linkedin.com/in/jonatas-gabriel-patrasana/)
 - Instagram: [@jonatasgabr1el](https://www.instagram.com/jonatasgabr1el/)
 
 ---
