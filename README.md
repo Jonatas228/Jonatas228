@@ -1,6 +1,6 @@
 # Olá, eu sou o Jonatas Gabriel 👋
 
-**Desenvolvedor Full Stack | Estudante de Análise e Desenvolvimento de Sistemas**
+**Desenvolvedor Full Stack | Formado em Análise e Desenvolvimento de Sistemas**
 
 ⚡ Transformando ideias em projetos reais.
 
